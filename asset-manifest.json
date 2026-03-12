@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/nerve-assigment/static/css/main.be5722d9.css",
+    "main.js": "/nerve-assigment/static/js/main.11f8a81d.js",
+    "static/js/453.5bf41d46.chunk.js": "/nerve-assigment/static/js/453.5bf41d46.chunk.js",
+    "index.html": "/nerve-assigment/index.html",
+    "main.be5722d9.css.map": "/nerve-assigment/static/css/main.be5722d9.css.map",
+    "main.11f8a81d.js.map": "/nerve-assigment/static/js/main.11f8a81d.js.map",
+    "453.5bf41d46.chunk.js.map": "/nerve-assigment/static/js/453.5bf41d46.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.be5722d9.css",
+    "static/js/main.11f8a81d.js"
+  ]
+}
